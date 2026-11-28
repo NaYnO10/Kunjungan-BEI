@@ -21,16 +21,18 @@ Features
 - Responsive Design — Tampilan menyesuaikan berbagai ukuran layar.
 - Interactive Navigation — Navigasi interaktif, animasi, dan smooth scrolling.
 
-Technologies Used
+## Technologies Used
 
-Technology| Description
-HTML5| Struktur halaman website
-CSS3| Styling dan responsive layout
-JavaScript| Interaksi dan fitur website
-Google Fonts| Typography website
+| Technology | Description |
+|:---|:---|
+| HTML5 | Struktur halaman website |
+| CSS3 | Styling dan responsive layout |
+| JavaScript | Interaksi dan fitur website |
+| Google Fonts | Typography website |
 
-Project Structure
+## Project Structure
 
+```text
 Kunjungan-BEI/
 ├── index.html
 ├── css/
@@ -53,6 +55,7 @@ Kunjungan-BEI/
 │   └── videos/
 │       └── vlog-kunjungan.mp4
 └── README.md
+```
 
 How to Run
 
