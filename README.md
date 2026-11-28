@@ -30,17 +30,12 @@ JavaScript| Interaksi dan fitur website
 Google Fonts| Typography website
 
 Project Structure
-
 industrial-visit-bei/
-│
 ├── index.html
-│
 ├── css/
 │   └── style.css
-│
 ├── js/
 │   └── script.js
-│
 ├── assets/
 │   ├── images/
 │   │   ├── hero-bei.jpg
@@ -54,10 +49,8 @@ industrial-visit-bei/
 │   │   ├── foto-08.jpg
 │   │   ├── foto-09.jpg
 │   │   └── foto-10.jpg
-│   │
 │   └── videos/
 │       └── vlog-kunjungan.mp4
-│
 └── README.md
 
 How to Run
