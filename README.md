@@ -1,82 +1,121 @@
-# Digital Documentation of Industrial Visit – Bursa Efek Indonesia
+DIGITAL DOCUMENTATION OF INDUSTRIAL VISIT
 
-Website dokumentasi digital kunjungan industri ke Bursa Efek Indonesia (SMK Negeri 2 Jakarta, 2026).
-Dibuat dengan HTML5, CSS3, dan JavaScript murni — tanpa backend, tanpa database.
+Bursa Efek Indonesia (BEI)
 
-## Cara Membuka
+Website dokumentasi digital kegiatan kunjungan industri ke Bursa Efek Indonesia (BEI). Project ini dibuat sebagai media informasi dan dokumentasi kegiatan kunjungan industri dengan desain modern, responsif, dan interaktif.
 
-Cukup buka file `index.html` dengan browser (klik dua kali), atau jalankan lewat local server
-jika ingin hasil yang lebih stabil.
+About The Project
 
-## Struktur Folder
+Website ini menyajikan informasi mengenai Bursa Efek Indonesia, rangkaian kegiatan kunjungan industri, dokumentasi foto, video vlog, serta kesimpulan dan refleksi dari kegiatan kunjungan.
 
-```
+Project ini dikembangkan menggunakan HTML, CSS, dan JavaScript tanpa menggunakan backend maupun database.
+
+Features
+
+- Landing Page — Halaman utama dengan desain modern dan informasi kunjungan industri.
+- BEI Profile — Informasi mengenai sejarah, fungsi, dan peran Bursa Efek Indonesia.
+- Activity Timeline — Rangkaian kegiatan selama kunjungan industri.
+- Photo Gallery — Galeri dokumentasi minimal 10 foto dengan fitur lightbox.
+- Video Vlog — Pemutar video dokumentasi kunjungan berdurasi 90 detik.
+- Conclusion & Reflection — Kesimpulan dan refleksi dari kegiatan kunjungan industri.
+- Responsive Design — Tampilan menyesuaikan berbagai ukuran layar.
+- Interactive Navigation — Navigasi interaktif, animasi, dan smooth scrolling.
+
+Technologies Used
+
+Technology| Description
+HTML5| Struktur halaman website
+CSS3| Styling dan responsive layout
+JavaScript| Interaksi dan fitur website
+Google Fonts| Typography website
+
+Project Structure
+
 industrial-visit-bei/
+│
 ├── index.html
+│
 ├── css/
 │   └── style.css
+│
 ├── js/
 │   └── script.js
+│
 ├── assets/
 │   ├── images/
 │   │   ├── hero-bei.jpg
-│   │   ├── foto-01.jpg ... foto-10.jpg
+│   │   ├── foto-01.jpg
+│   │   ├── foto-02.jpg
+│   │   ├── foto-03.jpg
+│   │   ├── foto-04.jpg
+│   │   ├── foto-05.jpg
+│   │   ├── foto-06.jpg
+│   │   ├── foto-07.jpg
+│   │   ├── foto-08.jpg
+│   │   ├── foto-09.jpg
+│   │   └── foto-10.jpg
+│   │
 │   └── videos/
 │       └── vlog-kunjungan.mp4
+│
 └── README.md
-```
 
-## Cara Mengganti Isi Website
+How to Run
 
-### 1. Mengganti Foto
+1. Clone repository ini:
 
-Siapkan 10 foto dokumentasi Anda, lalu ganti file di folder `assets/images/`:
+git clone https://github.com/USERNAME/industrial-visit-bei.git
 
-- Beri nama foto persis: `foto-01.jpg`, `foto-02.jpg`, ... sampai `foto-10.jpg`
-- Ukuran yang disarankan: minimal 1200 x 900 piksel (rasio 4:3)
-- Tidak perlu mengubah kode HTML apa pun — galeri otomatis menampilkan foto baru.
+2. Masuk ke folder project:
 
-Untuk mengganti caption (keterangan) tiap foto, buka `index.html` dan cari bagian
-`GALERI FOTO`, lalu ubah teks di dalam `<span class="foto-cap">...</span>`
-serta atribut `data-caption="..."` pada figure tersebut.
+cd industrial-visit-bei
 
-### 2. Mengganti Foto Hero (Latar Depan)
+3. Buka folder menggunakan Visual Studio Code.
 
-Ganti file `assets/images/hero-bei.jpg` dengan foto latar yang Anda inginkan
-(usulan foto gedung BEI atau foto kelompok). Ukuran disarankan: 1920 x 1080 piksel.
-Jika file belum diganti, latar akan menampilkan gradasi navy-gold yang tetap tampil rapi.
+4. Buka file "index.html" menggunakan browser atau extension Live Server.
 
-### 3. Mengganti Video
+Website dapat dijalankan secara lokal tanpa backend maupun database.
 
-- Format file: `.mp4` (gunakan H.264 agar kompatibel di semua browser)
-- Ganti file `assets/videos/vlog-kunjungan.mp4` dengan video vlog Anda
-- Nama file harus persis `vlog-kunjungan.mp4` — atau edit alamatnya di `index.html`
-  pada baris `<source src="assets/videos/vlog-kunjungan.mp4" ...>`
+Documentation
 
-Selama file video belum ada, halaman menampilkan tulisan
-"Video dokumentasi akan segera ditambahkan". Begitu file diletakkan, video langsung
-dapat diputar otomatis (dengan kontrol play, pause, volume, dan fullscreen bawaan HTML5).
+Photo Gallery
 
-### 4. Mengganti Nama, Kelas, dan Sekolah
+Masukkan foto dokumentasi kunjungan ke folder "assets/images/".
 
-Buka `index.html`, cari tulisan `[Nama Siswa]` dan `[Kelas]`
-(bagian "IDENTITAS (EDIT DI SINI)"), lalu ganti dengan nama dan kelas Anda.
-Nama sekolah sudah terisi: SMK Negeri 2 Jakarta.
+Gunakan nama file:
 
-### 5. Mengedit Konten Timeline / Kesimpulan
+- "hero-bei.jpg" untuk gambar utama landing page.
+- "foto-01.jpg" sampai "foto-10.jpg" untuk galeri dokumentasi.
 
-Seluruh teks kegiatan dan refleksi ada di `index.html` — cari bagian
-`RANGKAIAN KEGIATAN` dan `KESIMPULAN & REFLEKSI`. Cukup ubah paragrafnya;
-ikon dan kartu tidak perlu diubah.
+Video Documentation
 
-## Fitur
+Masukkan video vlog berdurasi 90 detik ke folder "assets/videos/" dengan nama:
 
-- Landing page hero dengan tombol "Jelajahi Dokumentasi"
-- Profil BEI (sejarah, pengertian, fungsi, pasar modal & saham, peran ekonomi)
-- Timeline interaktif 8 tahap kegiatan
-- Galeri 10 slot foto dengan hover effect + lightbox (navigasi panah & keyboard)
-- Video vlog HTML5 dengan placeholder
-- Kesimpulan & refleksi + kartu identitas siswa
-- Sticky navbar, active navigation, hamburger menu responsif, smooth scrolling,
-  scroll reveal, back to top
-- Tombol mode terang/gelap yang menyimpan pilihan tema di browser
+"vlog-kunjungan.mp4"
+
+Pastikan nama file sesuai dengan referensi pada kode website.
+
+Project Objectives
+
+1. Mendokumentasikan kegiatan kunjungan industri secara digital.
+2. Mengenal lebih jauh Bursa Efek Indonesia.
+3. Memahami dunia pasar modal dan investasi.
+4. Mengembangkan kreativitas dan keterampilan dalam pembuatan website.
+5. Menerapkan HTML, CSS, dan JavaScript dalam sebuah project nyata.
+
+Author
+
+Information| Details
+Name| Ignatius Nino Jumantoto
+Class| XI RPL 1
+School| SMK Negeri 2 Jakarta
+Project| Digital Documentation of Industrial Visit
+Year| 2026
+
+License
+
+Project ini dibuat untuk keperluan pembelajaran dan tugas individu sekolah.
+
+---
+
+Learning Beyond the Classroom, Exploring the Real World.
