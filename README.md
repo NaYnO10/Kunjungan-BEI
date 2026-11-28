@@ -30,7 +30,8 @@ JavaScript| Interaksi dan fitur website
 Google Fonts| Typography website
 
 Project Structure
-industrial-visit-bei/
+
+Kunjungan-BEI/
 ├── index.html
 ├── css/
 │   └── style.css
